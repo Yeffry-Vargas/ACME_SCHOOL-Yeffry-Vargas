@@ -7,7 +7,8 @@ const routes = {
   '/exams': { tag: 'exams-view',     title: 'Gestión de exámenes' },
   '/exams/questions': { tag: 'questions-editor', title: 'Preguntas del examen' },
   '/resolver/datos':  { tag: 'exam-start-view', title: 'Identificación', public: true },
-  '/resolver/examen': { tag: 'exam-take-view',  title: 'Examen', public: true }
+  '/resolver/examen': { tag: 'exam-take-view',  title: 'Examen', public: true },
+  '/resolver/resultado': { tag: 'result-view', title: 'Resultado', public: true }
 };
 
 export function navigate(path) {
